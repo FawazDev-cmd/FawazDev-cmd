@@ -49,7 +49,10 @@ Repositories document setup, architecture, evaluation methods, and the current s
 
 Experience in client success, sales, and marketing at Paal AI and Gambit Markets gives me a practical understanding of customer needs, product adoption, and communicating technical value. I bring that perspective to the software I build.
 
-My Computer Science studies at Caleb University and AI/ML training at APTECH cover statistics, machine learning, deep learning, NLP, and computer vision. Degree results and professional certification are pending.
+My Computer Science studies at Caleb University cover the foundations of software engineering and computing; final degree results are pending.
+
+**APTECH Computer Education | Smart Professional - Artificial Intelligence and Machine Learning**  
+Completed September 2026 · Certificate issued September 2026 · Grade: Credit. Training covered Python, data science, machine learning, deep learning, NLP, and applied projects.
 
 ## Let's connect
 
