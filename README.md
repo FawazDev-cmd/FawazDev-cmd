@@ -12,7 +12,7 @@ I build document intelligence, machine learning APIs, and AI workflow automation
 
 A document intelligence application for querying private PDFs with source citations. Combines semantic search and BM25 with Reciprocal Rank Fusion, reranking, citation validation, owner-scoped queries, and a React interface.
 
-[Live application](https://loreforge-jade.vercel.app/) · [Source & architecture](https://github.com/FawazDev-cmd/loreforge) · [Video walkthrough](https://youtu.be/3K6DPf49Cp4)
+[Live application](https://loreforge-jade.vercel.app/) · [Source & architecture](https://github.com/FawazDev-cmd/loreforge) · [Video walkthrough](https://youtu.be/Rc5Mw40AP90)
 
 Demo access: `loreforge-demo-2026`
 
