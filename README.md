@@ -57,7 +57,7 @@ Certificate obtained · Grade: Credit. Training covered Python, data science, ma
 
 ## Let's connect
 
-Open to AI/ML engineering, applied AI, software engineering, and backend roles, plus collaborations with teams building useful software. Based in Lagos, Nigeria; available for remote collaboration.
+Open to international remote opportunities in AI/ML engineering, applied AI, software engineering, and backend development, plus collaborations with teams building useful software.
 
 **Email:** [fawazsobowale.dev@gmail.com](mailto:fawazsobowale.dev@gmail.com)  
 **Secondary email:** [fawazsobo.developer@gmail.com](mailto:fawazsobo.developer@gmail.com)  
