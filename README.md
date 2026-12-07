@@ -20,11 +20,15 @@ I also built a repeatable offline evaluation to compare BM25, vector, and hybrid
 
 Demo access: `loreforge-demo-2026`
 
-### Fraud Detection API — a trained model behind a validated API
+### Fraud Detection API — reliable inference and careful ML evaluation
 
-I trained a logistic regression pipeline for fraud detection and exposed it through FastAPI. The API validates transaction inputs, returns model scores, and applies a configurable decision threshold. I added tests and Docker packaging so the inference workflow is easier to run and check.
+I built a fraud prediction API with FastAPI and scikit-learn, then worked on making both its predictions and its evaluation easier to trust. The service validates transaction inputs, checks the model artifact before loading it, and provides clear errors, readiness checks, and structured logs.
 
-[API examples & source](https://github.com/FawazDev-cmd/Fraud-Detection-API)
+I also built a separate, reproducible chronological benchmark to examine class imbalance, possible leakage, and threshold selection. That offline model reached **0.982 ROC-AUC, 0.743 average precision, and 85.3% fraud recall** on the internal test split. It's a useful benchmark, not a claim about the model currently served by the API or real-world performance.
+
+The repository includes Docker setup, CI, and **112 automated tests**.
+
+[Source, API examples & evaluation](https://github.com/FawazDev-cmd/Fraud-Detection-API)
 
 ### SentinelStream — from application logs to explainable incidents
 
