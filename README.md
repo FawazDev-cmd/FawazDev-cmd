@@ -2,7 +2,9 @@
 
 **AI/ML Engineer | Software Engineer**
 
-I build applied AI applications, machine learning APIs, and backend software. My work spans Python and JavaScript, connecting models to usable systems through retrieval, validation, persistence, testing, evaluation, and deployment.
+I'm a software engineer focused on AI/ML and backend development. Python is my main language, and I've also built applications with JavaScript.
+
+I like the engineering work behind AI products: making retrieval useful, putting models behind reliable APIs, and testing whether the results actually hold up.
 
 [Portfolio](https://fawazdev-cmd.github.io/) · [Try LoreForge](https://loreforge-jade.vercel.app/) · [Get in touch](mailto:fawazsobowale.dev@gmail.com)
 
@@ -10,7 +12,9 @@ I build applied AI applications, machine learning APIs, and backend software. My
 
 ### LoreForge — answers you can trace to the source
 
-A document intelligence application for querying indexed PDFs with source citations. Combines BM25 and vector search with Reciprocal Rank Fusion, optional reranking, citation validation, owner-scoped queries, and a React interface. Includes a reproducible offline evaluation harness comparing BM25, vector, and hybrid retrieval using ranking metrics, latency measurements, and deterministic regression checks; the documented pilot is small and does not establish a general ranking advantage.
+LoreForge lets you ask questions about indexed PDFs and check the sources behind an answer. I combined keyword and vector search with Reciprocal Rank Fusion, added citation checks, and built a React interface around the FastAPI backend.
+
+I also built a repeatable offline evaluation to compare BM25, vector, and hybrid retrieval on ranking quality and latency. The first pilot uses eight reviewed questions, so it's a starting point for testing, not proof that one approach always wins. Optional reranking is available, but I haven't established a measured gain from it.
 
 [Live application](https://loreforge-jade.vercel.app/) · [Source & architecture](https://github.com/FawazDev-cmd/loreforge) · [Video walkthrough](https://youtu.be/Rc5Mw40AP90)
 
@@ -18,19 +22,19 @@ Demo access: `loreforge-demo-2026`
 
 ### Fraud Detection API — a trained model behind a validated API
 
-A scikit-learn logistic regression pipeline served through FastAPI. Features startup model loading, validated transaction inputs, probability checks, a configurable decision threshold, automated tests, and Docker packaging.
+I trained a logistic regression pipeline for fraud detection and exposed it through FastAPI. The API validates transaction inputs, returns model scores, and applies a configurable decision threshold. I added tests and Docker packaging so the inference workflow is easier to run and check.
 
 [API examples & source](https://github.com/FawazDev-cmd/Fraud-Detection-API)
 
 ### SentinelStream — from application logs to explainable incidents
 
-An asynchronous log-processing system with deterministic anomaly detection, transactional persistence, stable incident identities, and keyset-paginated APIs. A Streamlit dashboard makes logs, findings, and incidents reviewable.
+SentinelStream processes application logs and groups related anomalies into incidents. I worked on the queue and worker flow, database persistence, stable incident IDs, and paginated APIs. A Streamlit dashboard makes it easier to inspect the logs and see why an incident was flagged.
 
 [Source & architecture](https://github.com/FawazDev-cmd/sentinelstream) · [Video walkthrough](https://youtu.be/AFZiWXwH5mg)
 
 ### Community Intelligence Agent — structured research inside Slack
 
-A JavaScript/Node.js event-driven AI workflow that turns public member research into structured onboarding reports. Connects Slack, Gemini, output validation, and PostgreSQL, while keeping evidence and inference distinct for human review.
+This JavaScript/Node.js agent responds to Slack events, gathers public member information, and drafts structured onboarding reports with Gemini. It validates the output, saves results in PostgreSQL, and separates source evidence from AI interpretation so a person can review the report.
 
 [Source & implementation](https://github.com/FawazDev-cmd/community-intelligence-agent) · [Video walkthrough](https://youtu.be/hVzIMP2UxzA)
 
@@ -43,11 +47,11 @@ A JavaScript/Node.js event-driven AI workflow that turns public member research 
 | Backend systems | Python, JavaScript, FastAPI, Node.js, PostgreSQL, asynchronous processing |
 | Quality and delivery | pytest, Node tests, Ruff, mypy, Docker, GitHub Actions |
 
-Repositories document setup, architecture, evaluation methods, and the current scope of each project.
+Each repository includes implementation details and setup notes; evaluation results are documented where available.
 
 ## Product and business perspective
 
-Experience in client success, sales, and marketing at Paal AI and Gambit Markets gives me a practical understanding of customer needs, product adoption, and communicating technical value. I bring that perspective to the software I build.
+Before focusing on engineering, I worked in sales, customer success, and marketing at Paal AI and Gambit Markets. That experience still shapes how I think about software: who needs it, what problem it solves, and whether people can actually use it.
 
 **Caleb University | B.Sc. Computer Science**  
 Academic requirements completed · Current classification: Second Class Upper (2:1) · Final results pending · Convocation expected 2027.
@@ -57,7 +61,7 @@ Certificate obtained · Grade: Credit. Training covered Python, data science, ma
 
 ## Let's connect
 
-Open to international remote opportunities in AI/ML engineering, applied AI, software engineering, and backend development, plus collaborations with teams building useful software.
+I'm open to international remote AI/ML and software engineering roles, including backend and applied AI work. I'm also happy to connect with people building useful products.
 
 **Email:** [fawazsobowale.dev@gmail.com](mailto:fawazsobowale.dev@gmail.com)  
 **Secondary email:** [fawazsobo.developer@gmail.com](mailto:fawazsobo.developer@gmail.com)  
