@@ -14,7 +14,9 @@ I like the engineering work behind AI products: making retrieval useful, putting
 
 LoreForge lets you ask questions about indexed PDFs and check the sources behind an answer. I combined keyword and vector search with Reciprocal Rank Fusion, added citation checks, and built a React interface around the FastAPI backend.
 
-I also built a repeatable offline evaluation to compare BM25, vector, and hybrid retrieval on ranking quality and latency. The first pilot uses eight reviewed questions, so it's a starting point for testing, not proof that one approach always wins. Optional reranking is available, but I haven't established a measured gain from it.
+I ran a controlled 32-query evaluation to see whether CrossEncoder reranking actually improved LoreForge's retrieval quality. It didn't in this setup. Hybrid retrieval achieved 0.943 Recall@5, 0.940 MRR@5, and 0.914 nDCG@5, while reranking slightly reduced all three metrics and increased median retrieval latency from 212 ms to 13.18 seconds.
+
+I kept reranking disabled by default and documented the experiment, limitations, and decision. The results cover retrieval quality, not the full RAG application.
 
 [Live application](https://loreforge-jade.vercel.app/) · [Source & architecture](https://github.com/FawazDev-cmd/loreforge) · [Video walkthrough](https://youtu.be/Rc5Mw40AP90)
 
@@ -32,9 +34,13 @@ The repository includes Docker setup, CI, and **112 automated tests**.
 
 ### SentinelStream — from application logs to explainable incidents
 
-SentinelStream processes application logs and groups related anomalies into incidents. I worked on the queue and worker flow, database persistence, stable incident IDs, and paginated APIs. A Streamlit dashboard makes it easier to inspect the logs and see why an incident was flagged.
+SentinelStream processes application logs and groups related anomalies into incidents. I built the asynchronous ingestion and worker pipeline, PostgreSQL persistence, deterministic incident grouping, and paginated APIs. A Streamlit dashboard makes the results easier to inspect.
 
-[Source & architecture](https://github.com/FawazDev-cmd/sentinelstream) · [Video walkthrough](https://youtu.be/AFZiWXwH5mg)
+I also evaluated correctness and performance against an isolated PostgreSQL database. Across three workloads, 1,600/1,600 accepted events were observed persisted, with a highest measured acceptance rate of 85.84 requests/second. HTTP p95 latency stayed below 190 ms, but database-observed persistence p95 increased from 11.60 to 146.80 seconds as workload size grew.
+
+That distinction matters: accepting an event is not the same as durably processing it. The evaluation documents the downstream latency, the system's non-durable queue, and the limits of what was measured.
+
+[Source, architecture & evaluation](https://github.com/FawazDev-cmd/sentinelstream) · [Video walkthrough](https://youtu.be/AFZiWXwH5mg)
 
 ### Community Intelligence Agent — structured research inside Slack
 
